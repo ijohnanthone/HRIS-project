@@ -46,7 +46,7 @@ MIDDLEWARE = [
 ]
 
 # Toggle to lock the entire website with a "Website Unavailable" pop-up
-SITE_UNAVAILABLE = os.getenv('SITE_UNAVAILABLE', 'true').lower() in ('1', 'true', 'yes')
+SITE_UNAVAILABLE = os.getenv('SITE_UNAVAILABLE', 'false').lower() in ('1', 'true', 'yes')
 
 ROOT_URLCONF = 'config.urls'
 
